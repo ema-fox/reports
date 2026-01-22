@@ -1,0 +1,20 @@
+#app {
+  display: grid;
+  grid-template-columns: max-content max-content max-content max-content;
+  gap: 0.3em 1ch;
+
+}
+
+#app > div {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
+}
+
+.number {
+  text-align: right;
+}
+
+.mantissa {
+  margin-left: -1ch;
+}
